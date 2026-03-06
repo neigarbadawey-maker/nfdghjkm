@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Tasks</title>
+</head>
+<body>
+<h1>My Capstone Tasks</h1>
+<input id="taskInput" type="text" placeholder="write a task">
+<button onclick="addTask()">Add</button>
+<ul id="list"></ul>
+<hr>
+<dialog id="tip">
+<p>Success is a decision. If you need it, work for it.</p>
+<button onclick="document.getElementById('tip').close()">close</button>
+</dialog>
+<button onclick="document.getElementById('tip').showModal()">show tip</button>
+<script src="script.js"></script>
+</body>
+</html>
